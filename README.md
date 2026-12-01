@@ -294,7 +294,7 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 
 **Footnote**
 
-1. <a id="foot-1"></a>Human-facing entry point, usually the blog or research index rather than the corporate root. [↩](#foot-1)
+<a id="foot-1"></a>1. Human-facing entry point, usually the blog or research index rather than the corporate root. [↩](#foot-1)
 2. <a id="foot-2"></a>A working feed where one exists: `RSS`, `JSON`, `YouTube`, `X` or `Email`; otherwise `Website` (check the site for its newsletter). A trailing `*` marks a paid subscription. [↩](#foot-2)
 3. <a id="foot-3"></a>**Category** are based on a predefined classification system, ordered by primary focus: Official, Vulnerability, Exploit, Threat Intelligence, Malware Analysis, DFIR, Security News, Data Breach, Privacy, Cybercrime, Dark Web, AI Security, Supply Chain, AppSec, Offensive Security, Cloud Security, Mobile Security, Hardware, Crypto/Web3, ICS/OT, Academic, Research, Podcast/Video, Social/OSINT, Education, Tooling, Phishing. [↩](#foot-3)
 
