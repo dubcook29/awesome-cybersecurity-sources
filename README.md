@@ -1,5 +1,11 @@
 # Awesome Cybersecurity Sources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<div align="center">
+
+**✨ May we walk alongside AI, not fight against it. ✨**
+
+</div>
+
 This is a fun and awesome project. Its purpose is to collect information sources related to **cybersecurity** from around the world, 
 with the help of the GitHub community. These sources can be "company websites, product websites, forums, tech websites, blogs, podcasts, Twitter, Weibo,  etc."
 —**any information source related to cybersecurity**.
