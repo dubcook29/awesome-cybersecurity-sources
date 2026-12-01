@@ -15,7 +15,7 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 
 > Includes **269** publicly accessible resources, covering cybersecurity news, threat intelligence, vulnerability data, incident response, and related professional fields. **Compiled as of December 1, 2026.**
 
-| Name | Homepage<sup><a href="#foot-1" id="foot-1">[1]</a></sup> | Subscribe<sup><a href="#foot-2" id="foot-2">[2]</a></sup> | Category<sup><a href="#foot-3" id="foot-3">[3]</a></sup> | [Index (0-9)](#index-rubric) | Languages | Summary |
+| Name | Homepage<sup><a href="#foot-1" id="ref-foot-1">[1]</a></sup> | Subscribe<sup><a href="#foot-2" id="ref-foot-2">[2]</a></sup> | Category<sup><a href="#foot-3" id="ref-foot-3">[3]</a></sup> | [Index (0-9)](#index-rubric) | Languages | Summary |
 |:----:|:--------:|:---------:|:--------:|:-----:|:---------:|:--------|
 |AWS Security Blog|[Blog Home](https://aws.amazon.com/blogs/security/)|[RSS](https://aws.amazon.com/blogs/security/feed/)|Security News, Security Incidents, Vulnerability Disclosures, Vulnerability Analysis|9|EN|AWS's official blog for security, identity, and compliance — new service launches, announcements, and technical how-tos|
 | ACSC | [Home](https://www.cyber.gov.au/) | Website | Official, Security News | 9 | EN | Australian Cyber Security Centre; alerts, advisories, ransomware guidance and the annual Cyber Threat Report. |
@@ -294,9 +294,9 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 
 **Footnote**
 
-<a id="foot-1"></a>1. Human-facing entry point, usually the blog or research index rather than the corporate root. [↩](#foot-1)
-2. <a id="foot-2"></a>A working feed where one exists: `RSS`, `JSON`, `YouTube`, `X` or `Email`; otherwise `Website` (check the site for its newsletter). A trailing `*` marks a paid subscription. [↩](#foot-2)
-3. <a id="foot-3"></a>**Category** are based on a predefined classification system, ordered by primary focus: Official, Vulnerability, Exploit, Threat Intelligence, Malware Analysis, DFIR, Security News, Data Breach, Privacy, Cybercrime, Dark Web, AI Security, Supply Chain, AppSec, Offensive Security, Cloud Security, Mobile Security, Hardware, Crypto/Web3, ICS/OT, Academic, Research, Podcast/Video, Social/OSINT, Education, Tooling, Phishing. [↩](#foot-3)
+1. <a id="foot-1"></a>Human-facing entry point, usually the blog or research index rather than the corporate root. [↩](#ref-foot-1)
+2. <a id="foot-2"></a>A working feed where one exists: `RSS`, `JSON`, `YouTube`, `X` or `Email`; otherwise `Website` (check the site for its newsletter). A trailing `*` marks a paid subscription. [↩](#ref-foot-2)
+3. <a id="foot-3"></a>**Category** are based on a predefined classification system, ordered by primary focus: Official, Vulnerability, Exploit, Threat Intelligence, Malware Analysis, DFIR, Security News, Data Breach, Privacy, Cybercrime, Dark Web, AI Security, Supply Chain, AppSec, Offensive Security, Cloud Security, Mobile Security, Hardware, Crypto/Web3, ICS/OT, Academic, Research, Podcast/Video, Social/OSINT, Education, Tooling, Phishing. [↩](#ref-foot-3)
 
 ## Index rubric
 
