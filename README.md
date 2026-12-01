@@ -13,4 +13,4 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 
 | Name | Homepage | Subscribe | Category | Index (0-9) | Languages | Summary |
 |:----:|:--------:|:---------:|:--------:|:-----:|:---------:|:--------|
-|AWS Security Blog|[Blog Home](aws.amazon.com/blogs/security/)|[RSS](aws.amazon.com/blogs/security/feed/)|Security News, Security Incidents, Vulnerability Disclosures, Vulnerability Analysis|9|EN|AWS's official blog for security, identity, and compliance — new service launches, announcements, and technical how-tos|
+|AWS Security Blog|[Blog Home](https://aws.amazon.com/blogs/security/)|[RSS](https://aws.amazon.com/blogs/security/feed/)|Security News, Security Incidents, Vulnerability Disclosures, Vulnerability Analysis|9|EN|AWS's official blog for security, identity, and compliance — new service launches, announcements, and technical how-tos|
