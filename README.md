@@ -19,7 +19,7 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 
 ## Dataset
 
-> Includes **271** publicly accessible resources, covering cybersecurity news, threat intelligence, vulnerability data, incident response, and related professional fields. **Compiled as of December 8, 2026.**
+> Includes **272** publicly accessible resources, covering cybersecurity news, threat intelligence, vulnerability data, incident response, and related professional fields. **Compiled as of December 18, 2026.**
 
 | Name | Homepage<sup><a href="#foot-1" id="ref-foot-1">[1]</a></sup> | Subscribe<sup><a href="#foot-2" id="ref-foot-2">[2]</a></sup> | Category<sup><a href="#foot-3" id="ref-foot-3">[3]</a></sup> | [Index (0-9)](#index-rubric) | Languages | Summary |
 |:----:|:--------:|:---------:|:--------:|:-----:|:---------:|:--------|
@@ -295,6 +295,7 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 | 0xdf hacks stuff | [Home](https://0xdf.gitlab.io/) | [RSS](https://0xdf.gitlab.io/feed.xml) | Education, Offensive Security | 6 | EN | Detailed Hack The Box and CTF walkthroughs with reproducible exploitation notes; excellent for hands-on learning. |
 | BALDUR. Research & Advisories | [Home](https://baldur.dk/research/) | Website | Vulnerability, Security Advisory | 7 | EN | BALDUR dedicate extensive time to research through activities such as zero-day vulnerability research and tool development. Our research collection is built upon the accomplishments of our dedicated Baldur team members careers. This is done to stay ahead of the industry and keep our customers secure. Baldur is devoted to responsible disclosure, to ensure the vulnerabilities are patched and customers are protected. |
 | SafeDep | [Home](https://safedep.io/blog) | Website | Vulnerability, Threat Intelligence, Security Advisory | 7 | EN | The latest updates and insights on open source security & engineering. |
+| 1dayexploit | [Home](https://1dayexploit.com/blog/) | [RSS](https://1dayexploit.com/rss.xml) | Vulnerability & Exploit Intelligence, Vulnerability Research | 7 | EN | Technical deep-dives and root cause analyses of recently disclosed CVEs - reverse engineering patches, building proof-of-concepts, and documenting exploitation techniques in the 1-day window. |
 
 **Additional notes**
 
