@@ -19,7 +19,7 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 
 ## Dataset
 
-> Includes **274** publicly accessible resources, covering cybersecurity news, threat intelligence, vulnerability data, incident response, and related professional fields. **Compiled as of December 24, 2026.**
+> Includes **275** publicly accessible resources, covering cybersecurity news, threat intelligence, vulnerability data, incident response, and related professional fields. **Compiled as of December 26, 2026.**
 
 | Name | Homepage<sup><a href="#foot-1" id="ref-foot-1">[1]</a></sup> | Subscribe<sup><a href="#foot-2" id="ref-foot-2">[2]</a></sup> | Category<sup><a href="#foot-3" id="ref-foot-3">[3]</a></sup> | [Index (0-9)](#index-rubric) | Languages | Summary |
 |:----:|:--------:|:---------:|:--------:|:-----:|:---------:|:--------|
@@ -298,6 +298,8 @@ You can also submit any suggestions via [**ISSUES**](https://github.com/dubcook2
 | 1dayexploit | [Home](https://1dayexploit.com/blog/) | [RSS](https://1dayexploit.com/rss.xml) | Vulnerability & Exploit Intelligence, Vulnerability Research | 7 | EN | Technical deep-dives and root cause analyses of recently disclosed CVEs - reverse engineering patches, building proof-of-concepts, and documenting exploitation techniques in the 1-day window. |
 | RedEye Security | [Home](https://threat-intelligence.redeyesecurity.com/blog/) | Website | Threat Intelligence, | 7 | EN | Threat analysis and advisories spanning critical infrastructure, enterprise, cloud, and AI, from RedEye Security. |
 | SPR Blog | [Home](https://www.supernetworks.org/pages/blog) | Website | Vulnerability | 6 | EN | |
+| CVE Radar | [Home](https://cve.socradar.io/) | Website | Vulnerability.| 6 | EN | CVE Database KEV, EPSS & Exploit Intelligence. CVE Radar is SOCRadar's free vulnerability intelligence tool. It opens on the CISA KEV catalog — vulnerabilities with evidence of exploitation against real targets — enriched with published exploit code, attributed threat groups, malware families and detection rules. Beyond that set it reaches the whole published CVE catalog, so an identifier without a write-up still resolves to what is known about it: scores, affected scope and exploitation flags. The NVD and MITRE records are the authoritative registry: identifier, description, scores, affected versions. CVE Radar keeps those and adds the evidence around them — public exploit repositories, exploit probability history, KEV listing and due dates, ransomware association, named threat actors, vendor remediation text, references, and the reporting that mentions the CVE. Every field on a page names where it came from, so the enrichment can be traced rather than trusted. News polls public security outlets and links each story to the CVE identifiers it names, alongside proof-of-concept repositories filed against a CVE and posts discussing it — so a headline and the vulnerability record it is about are one click apart. Trends works from the whole published catalog rather than only the written-up pages: monthly publication volume, how quickly entries are added to the KEV catalog, and vendor, weakness and product rankings over the last twelve months. |
+
 
 **Additional notes**
 
